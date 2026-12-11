@@ -43,7 +43,7 @@
 
 
 ## 📄 **Projects**
-| Year | Project | Affiliation |
+| Year | Project | Group |
 |:---:|:---|:---:|
 | `2020` | **[SIR-based Real-time COVID-19 Spread Prediction](https://github.com/lamiro3/Python/tree/main/covid_19_forecasting_model)** | ![Seolhwa High](https://img.shields.io/badge/Seolhwa%20High-1D9E75?style=flat-square) |
 | `2021` | **[COVID-19 × Social Distancing Correlation Study (V.S.S.)](https://github.com/lamiro3/Python/tree/main/virus_diffusion_simulation_program)** | ![Seolhwa High](https://img.shields.io/badge/Seolhwa%20High-1D9E75?style=flat-square) |
