@@ -79,7 +79,7 @@
   <li><a href="https://github.com/lamiro3/lamiro3/blob/main/%EB%8F%99%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90_Web_%ED%85%AC_%EA%B3%A0%ED%83%9C%ED%98%84_%EC%88%98%EB%A3%8C%EC%A6%9D.pdf" target="_blank">10th DGU UMC WEB Part challenger (2026.03.14 ~ 2026.08.22)</a></li>
   <li><a href="https://github.com/UMC-POP-IT/Pop-It-FE">10th UMC Ferrum chapter "demoday" - POP IT - Frontend Part Leader (2026.06.22 ~ 2026.08.22)</a></li>
   <li><a href="https://github.com/wo0oo/SafeMoney">2026 Finance AI Challenge - SafeMoney - Data/AI part (2026.07.28 ~ 2026.09.07)</a></li>
-  <li><a href="https://sangsoolim.notion.site/">DGU PRISM Lab Undergraduate Intern (2026.07.02 ~ ing)</a></li>
+  <li><a href="https://sangsoolim.notion.site/">DGU PRISM Lab Undergraduate Intern (2026.07.02 ~ 2026.12.17)</a></li>
   <li>GDGoC(Google Developer Group on Campus) DGU 4th General Member - S/W Engineer - AI/ML (2026.09.15 ~ ing)</li>
 </ol>
 
