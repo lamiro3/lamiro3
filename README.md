@@ -31,9 +31,8 @@
 
 ## 👀 **Interests**
 <ul>
-  <li>Drug Response Prediction</li>
   <li>Computer Vision</li>
-  <li>Machine Learning</li>
+  <li>LLM</li>
   <li>Data Analysis</li>
   <li>WEB</li>
 </ul>
